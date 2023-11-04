@@ -1,0 +1,15 @@
+Nov 3 2023
+
+Jake and Cal start seeding the CAREER plots. First day is mostly spent developing a seeding protocol and working out issues as they arise. Andrea also asked if we could seed blocks that have all the burlap laid down first so we're seeding out of numerical order.
+
+We seeded 1.5 blocks (finished block 19 and started block 20). Our current procedure looks like:
+
+* We seeded all the blocks by starting facing west, and with plot 1 being the plot in the top left corner. The plot numbering was by row so plots 1-2-3-4 are at the top, followed by 5-6-7-8 a row below, etc.
+
+1. Layout background packets and bags into their appropriate plot. Then take a photo of each plot with a quadrat laid down to make the actual plot space, and with a whiteboard labeled with the block number, the date, and the background packet/bag in each plot on top of the whiteboard to identify what species was seeded as the background if needed. All photos should be taken facing uphill, and the uphill direction should be labeled on the whiteboard as well.
+
+2. Working either one row or column of plots at a time, put down a quadrat without paracord and seed the background species in the plot. Then switch quadrats to one with paracord subplots and seed the phytometers for that plot.
+
+3. Seed one plot at a time until the entire block is seeded.
+
+4. Label the block by writing "Block X" on an aluminum tag, tie the tag to a stakechaser, and hammer the nail into the soil at the bottom right downhill corner of the block.  
