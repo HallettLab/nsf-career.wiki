@@ -13,3 +13,7 @@ We seeded 1.5 blocks (finished block 19 and started block 20). Our current proce
 3. Seed one plot at a time until the entire block is seeded.
 
 4. Label the block by writing "Block X" on an aluminum tag, tie the tag to a stakechaser, and hammer the nail into the soil at the bottom right downhill corner of the block.  
+
+Nov 4 2023
+
+Finished seeding blocks 20, 21, and 22. Started seeding block 23. In all, seeded 2.75 blocks. This seems like roughly the rate two people can seed at (~3 blocks a day) when the weather is good as we had a sunny day. 
