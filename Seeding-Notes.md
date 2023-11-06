@@ -17,3 +17,7 @@ We seeded 1.5 blocks (finished block 19 and started block 20). Our current proce
 Nov 4 2023
 
 Finished seeding blocks 20, 21, and 22. Started seeding block 23. In all, seeded 2.75 blocks. This seems like roughly the rate two people can seed at (~3 blocks a day) when the weather is good as we had a sunny day. 
+
+Nov 5 2023
+
+Finished seeding blocks 23 and 24. Then moved on to seed block 34 (next block that had all the burlap down). Used the block 25 datasheet for block 34, so will continue to use the phytometer seeding orders for blocks 26 and 27 for blocks 35 and 36. 
