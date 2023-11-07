@@ -21,3 +21,9 @@ Finished seeding blocks 20, 21, and 22. Started seeding block 23. In all, seeded
 Nov 5 2023
 
 Finished seeding blocks 23 and 24. Then moved on to seed block 34 (next block that had all the burlap down). Used the block 25 datasheet for block 34, so will continue to use the phytometer seeding orders for blocks 26 and 27 for blocks 35 and 36. 
+
+Nov 6 2023
+
+Seeded blocks 35, 36, and 37, 10 blocks in total now done.
+
+Nov 7 2023
