@@ -27,3 +27,5 @@ Nov 6 2023
 Seeded blocks 35, 36, and 37, 10 blocks in total now done.
 
 Nov 7 2023
+
+Set up the eight extra blocks to be grazed by cattle. Seeded block 38, and started block 39.
