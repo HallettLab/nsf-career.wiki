@@ -29,3 +29,7 @@ Seeded blocks 35, 36, and 37, 10 blocks in total now done.
 Nov 7 2023
 
 Set up the eight extra blocks to be grazed by cattle. Seeded block 38, and started block 39.
+
+Nov 8 2023
+
+Finished seeding block 39 in the morning, up to 12 total blocks seeded. Took the rest of the day off to drive Cal to airport/pick up Rachael from the airport.
