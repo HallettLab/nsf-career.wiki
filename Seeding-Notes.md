@@ -33,3 +33,7 @@ Set up the eight extra blocks to be grazed by cattle. Seeded block 38, and start
 Nov 8 2023
 
 Finished seeding block 39 in the morning, up to 12 total blocks seeded. Took the rest of the day off to drive Cal to airport/pick up Rachael from the airport.
+
+Nov 9 2023
+
+Starting working with Rachael, seeded Blocks 40, 41, and 42.
