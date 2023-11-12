@@ -37,3 +37,11 @@ Finished seeding block 39 in the morning, up to 12 total blocks seeded. Took the
 Nov 9 2023
 
 Starting working with Rachael, seeded Blocks 40, 41, and 42.
+
+Nov 10 2023
+
+Seeded Blocks 43, 44, and 45. Stopped taking photos of each plot after Block 43 unless noticeable amount of heterogeneity that could be quantified with a photo. Also may have double seeded a low density GITR phytometer in an AVBA low background plot in Block 43. If one GITR phyto packet short when seeding the last of the original 48 blocks, that will confirm a double seeded subplot.
+
+Nov 11 2023
+
+Seeded blocks 46, 47, and 48. Started seeding block 18, only finished 3/4 of the plots before sundown.
