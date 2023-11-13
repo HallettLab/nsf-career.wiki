@@ -45,3 +45,7 @@ Seeded Blocks 43, 44, and 45. Stopped taking photos of each plot after Block 43 
 Nov 11 2023
 
 Seeded blocks 46, 47, and 48. Started seeding block 18, only finished 3/4 of the plots before sundown.
+
+Nov 12 2023
+
+Finished seeding block 18, seeded blocks 17 and 16 and 1, and seeded the first 1/4 of block 2.
