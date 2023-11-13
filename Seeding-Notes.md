@@ -52,4 +52,4 @@ Finished seeding block 18, seeded blocks 17 and 16 and 1, and seeded the first 1
 
 Nov 13 2023
 
-Finished seeding block 2, completely seeded blocks 3 and 4. In block 4 plot 12 (AVBA high background) Rachael may have seeded 13 or 19 seeds of ACAM in subplot 7.
+Finished seeding block 2, completely seeded blocks 3 and 4. In block 4 plot 12 (AVBA high background) Rachael may have seeded 13 or 19 seeds of ACAM in subplot 7. Overall, now have 28/56 blocks seeded.
