@@ -56,7 +56,7 @@ Finished seeding block 2, completely seeded blocks 3 and 4. In block 4 plot 12 (
 
 Nov 14 2023
 
-Day off
+Day off, made datasheets for the extra blocks.
 
 Nov 15 2023
 
@@ -65,3 +65,14 @@ Started seeding with Anna. Seeded blocks 5, 6, and half of block 8.
 Nov 16 2023
 
 Finished block 8, fully seeded blocks 7 and 6, and seeded 3/4 of block 10.
+
+Nov 17 2023
+
+Finished seeding block 10, and seeded blocks 11 and 12. Now have 36/56 seeded.
+
+Nov 18 2023
+
+No seeding due to weather. Prepped all the seed for the extra blocks and fertilizer for the original 48. Also checked out soil moisture sensors (~10) that Jasmin used in MegaComp plots and can use them in my plots.
+
+Nov 19 2023
+
