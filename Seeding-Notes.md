@@ -76,3 +76,7 @@ No seeding due to weather. Prepped all the seed for the extra blocks and fertili
 
 Nov 19 2023
 
+Seeded blocks 13, 14, and 15. Block 15 had a lot of Avena litter and seed in it, we removed as much seed as we could but there is most likely still a few seeds in each plot.
+
+Nov 20 2023
+
