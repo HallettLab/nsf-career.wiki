@@ -80,3 +80,4 @@ Seeded blocks 13, 14, and 15. Block 15 had a lot of Avena litter and seed in it,
 
 Nov 20 2023
 
+Seeded blocks 25, 26, and 27. Block 27 had Avena litter and seeds, cleaned plot as best as we could before seeding.
