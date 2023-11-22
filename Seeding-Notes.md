@@ -75,6 +75,7 @@ Nov 18 2023
 No seeding due to weather. Prepped all the seed for the extra blocks and fertilizer for the original 48. Also checked out soil moisture sensors (~10) that Jasmin used in MegaComp plots and can use them in my plots.
 
 Nov 19 2023
+*Some blocks from here on out had thick thatch layers over the plots, those blocks were raked before seeding.
 
 Seeded blocks 13, 14, and 15. Block 15 had a lot of Avena litter and seed in it, we removed as much seed as we could but there is most likely still a few seeds in each plot.
 
