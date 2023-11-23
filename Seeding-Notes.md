@@ -86,3 +86,7 @@ Seeded blocks 25, 26, and 27. Block 27 had Avena litter and seeds, cleaned plots
 Nov 21 2023
 
 Seeded blocks 28, 29, and 30.
+
+Nov 22 2023
+
+Seeded blocks 31, 32, and 33. Raked litter out of all three, and 32 still had some Avena seeds left behind. 48/48 blocks are now seeded, we ended with one extra GITR low phyto packet. So either more than needed were prepped or a low density GITR subplot was not seeded.
