@@ -95,13 +95,13 @@ Nov 23 2023
 
 Spread fertilizer and install soil moisture sensors across the original 48 blocks. Fertilizer was added at the set level, blocks with added N are:
 
-Blocks 7, 8, 9
-Blocks 10, 11, 12
-Blocks 13, 14, 15
-Blocks 25, 26, 27
-Blocks 28, 29, 30
-Blocks 31, 32, 33
-Blocks 46, 47, 48
+* Blocks 7, 8, 9
+* Blocks 10, 11, 12
+* Blocks 13, 14, 15
+* Blocks 25, 26, 27
+* Blocks 28, 29, 30
+* Blocks 31, 32, 33
+* Blocks 46, 47, 48
 
 Fertilizer was urea (33-0-0) and was hand spread at 10g/m2. Fertilized sets were marked with a purple stakechaser placed next to the most uphill block.
 
@@ -109,21 +109,21 @@ Soil sensors were the ones used by Jasmin in the MegaComp plots. Sensors were re
 
 Three sensors were placed in each water treatment across unfertilized blocks only for three replicates per treatment. Sensors were placed in top right corner above plot 2 (not in plot space) in each block. Blocks with senors are as follows:
 
-Blocks 22, 23, 24
-Blocks 37, 38, 39
-Blocks 40, 41, 42
+* Blocks 22, 23, 24
+* Blocks 37, 38, 39
+* Blocks 40, 41, 42
 
 Sensors old location and new location are as follows:
 
-MegaComp block 3 plot 18 ----> CAREER block 41
-MegaComp block 4 plot 20 ----> CAREER block 40
-MegaComp block 5 plot 2 ----> CAREER block 23
-MegaComp block 6 plot 16 ----> CAREER block 39
-MegaComp block 7 plot 15 ----> CAREER block 24
-MegaComp block 8 plot 20 ----> CAREER block 22
-MegaComp block 12 plot 9 ----> CAREER block 42
-MegaComp block 14 plot 4 ----> CAREER block 37
-MegaComp block 16 plot 10 ----> CAREER block 38
-MegaComp block 6 plot 16 ----> CAREER block 39
+* MegaComp block 3 plot 18 ----> CAREER block 41
+* MegaComp block 4 plot 20 ----> CAREER block 40
+* MegaComp block 5 plot 2 ----> CAREER block 23
+* MegaComp block 6 plot 16 ----> CAREER block 39
+* MegaComp block 7 plot 15 ----> CAREER block 24
+* MegaComp block 8 plot 20 ----> CAREER block 22
+* MegaComp block 12 plot 9 ----> CAREER block 42
+* MegaComp block 14 plot 4 ----> CAREER block 37
+* MegaComp block 16 plot 10 ----> CAREER block 38
+* MegaComp block 6 plot 16 ----> CAREER block 39
 
 Sensor from MegaComp block 15, plot 16 was collected but not placed in a new block and is in storage.
