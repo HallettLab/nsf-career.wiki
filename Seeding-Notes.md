@@ -127,3 +127,15 @@ Sensors old location and new location are as follows:
 * MegaComp block 6 plot 16 ----> CAREER block 39
 
 Sensor from MegaComp block 15, plot 16 was collected but not placed in a new block and is in storage.
+
+Nov 24 2023
+
+Started seeding the extra grazed blocks. Seeded blocks 49, 50, and 51.
+
+Nov 25 2023
+
+Seeded blocks 52, 53, and 54.
+
+In block 54 plot 17 (PLER high background) the phytometer positions of GITR and BRHO were accidentally swapped. GITR is in subplot 3 and BRHO is in subplot 6.
+
+Nov 26 2023
