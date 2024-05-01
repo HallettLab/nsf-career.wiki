@@ -46,3 +46,22 @@ April 24th
 
 All sampled in Blocks 16,19,25,26,28,30,31,33. Also spoke with Lauren and moving forward when collecting background samples of species that do not seem like they will last the season (so most likely won't be around when neighborhood estimates of future phytos are made, mainly TIWI) neighborhood estimates (10 cm and 18 cm) will be taken by placing neighborhoods in the center of each subplot in the background plot and recording the number of background individuals present. 
 
+April 25th 
+
+Everyone started sampling PLER, GITR, ERBO, and TIWI in drought blocks. Sampled Blocks 19,27,29,31,32,33,35
+
+April 26th
+
+Drought sampling, sampled Blocks 24,27,32,35,38
+
+April 29th
+
+Drought sampling, sampled Blocks 1, 24, 35, 38, 45, 46. Have to circle back to Blocks 1,6,7,11,15,16 to collect PLER, GITR, neighborhoods for 0 ERBO/TIWI phytos and neighborhood estimates for PLER/GITR/ERBO/TIWI backgrounds
+
+April 30th
+
+All sampled Blocks 1,6,7,40,45,46
+
+May 1st
+
+All sampled Blocks 7, 11, 15,16, 34, 39, 40. MD and SB finished their drought blocks and switched back to collecting ERBO and TIWI from control/irrigated blocks
