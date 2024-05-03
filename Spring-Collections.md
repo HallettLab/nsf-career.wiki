@@ -65,3 +65,7 @@ All sampled Blocks 1,6,7,40,45,46
 May 1st
 
 All sampled Blocks 7, 11, 15,16, 34, 39, 40. MD and SB finished their drought blocks and switched back to collecting ERBO and TIWI from control/irrigated blocks
+
+May 2nd
+
+All sampled Blocks Blocks 7,11,36,39,41,42,43,47. Drought block sampling for PLER/GITR/ERBO/TIWI was finished 
