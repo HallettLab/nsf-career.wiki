@@ -68,4 +68,24 @@ All sampled Blocks 7, 11, 15,16, 34, 39, 40. MD and SB finished their drought bl
 
 May 2nd
 
-All sampled Blocks Blocks 7,11,36,39,41,42,43,47. Drought block sampling for PLER/GITR/ERBO/TIWI was finished 
+All sampled Blocks Blocks 7,11,36,39,41,42,43,47. Drought block sampling for PLER/GITR/ERBO/TIWI was finished.
+
+May 3rd
+
+Back to ERBO/TIWI sampling. All sampled Blocks 44,48,49,50,51,52.
+
+May 6th
+
+All sampled Blocks 49,50,51,52,53,55,56
+
+May 7th
+
+Continued TIWI and ERBO sampling and started PLER sampling in control and irrigated blocks. All sampled Blocks 49, 53, 54, 55, 56, 2, 3, 4. Blocks sampled during the first week of collections (4/15-4/19) did not have neighborhoods measured for subplots with 0 ERBO and TIWI phytos. I think this roughly corresponds to Blocks 1-18, so all the control and irrigated blocks in that range need to have neighborhoods taken for 0 ERBO and TIWI phytos. Additionally, background estimates need to be made for PLER (all), ERBO, and TIWI background plots (all blocks sampled through 4/24). I believe all drought blocks should have these data except for Blocks 15 and 16.
+
+May 8th
+
+All sampled Blocks 2,3,5,8,9,13,54 (finishing ERBO/TIWI). This was MD's last day sampling; she started feeling sick that day and ended up going home on 5/9 (last day originally planned to be 5/10.
+
+May 9th
+
+DB, SB, and JS sampling. Sampled Blocks 5, 9, 13, 14. JS also went back to Blocks 15 (just for plot 5 ERBO) and 16 and did 0 ERBO and TIWI neighborhood measurements as the sampling protocol changed midway through sampling. Also think that Blocks 15 and 16 need background subplot estimates for GITR, PLER, ERBO, and TIWI.
