@@ -91,3 +91,9 @@ May 9th
 DB, SB, and JS sampling. Sampled Blocks 5, 9, 13, 14. JS also went back to Blocks 15 (just for plot 5 ERBO) and 16 and did 0 ERBO and TIWI neighborhood measurements as the sampling protocol changed midway through sampling. Also think that Blocks 15 and 16 need background subplot estimates for GITR, PLER, ERBO, and TIWI.
 
 Also noticed no ERBO data recorded for plots in Block 27 expect for Mono plots. Was sampled by MD after changes to sampling protocol so all data should be there; will double check her old datasheets.
+
+May 10th
+
+Sampled Blocks 5,9,10,17,18,20. Block 17 should be the last one where 0 TIWI and ERBO phytos needed to have neighborhood and weed cover measured. Going forward all Blocks first sampled through 4/25 need background estimates for ERBO and TIWI in addition to PLER.
+
+Double checked GITR, PLER, ERBO, TIWI background estimates for Blocks 15 and 16 and they were already done so no need to do those.
