@@ -97,3 +97,15 @@ May 10th
 Sampled Blocks 5,9,10,17,18,20. Block 17 should be the last one where 0 TIWI and ERBO phytos needed to have neighborhood and weed cover measured. Going forward all Blocks first sampled through 4/25 need background estimates for ERBO and TIWI in addition to PLER.
 
 Double checked GITR, PLER, ERBO, TIWI background estimates for Blocks 15 and 16 and they were already done so no need to do those.
+
+May 13th
+
+Sampled Blocks 10, 20, 22, 23, 25, 26, 28, 31
+
+May 14th
+
+Sampled Blocks 26, 28, 30, 33, 34, 36, 42, 43
+
+May 15th
+
+Sampled Blocks 30, 37, 39, 43, 44, 47, 48, 49. Will finish PLER tomorrow and start on GITR in control/irrigated blocks
