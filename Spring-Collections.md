@@ -109,3 +109,11 @@ Sampled Blocks 26, 28, 30, 33, 34, 36, 42, 43
 May 15th
 
 Sampled Blocks 30, 37, 39, 43, 44, 47, 48, 49. Will finish PLER tomorrow and start on GITR in control/irrigated blocks
+
+May 16th
+
+Sampled Blocks 39, 41, 50, 51, 52, 53, 54, 55, 56
+
+May 17th
+
+Finished PLER sampling and moved on to GITR sampling in control/ irrigated blocks. Sampled Blocks 54, 56, 2, 3, 4, 5, 9. Escaped cows were seen on the hill around 08:30, potentially grazed on Blocks 17, 18, 20, 21. Removed by Andrea
