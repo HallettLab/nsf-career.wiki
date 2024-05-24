@@ -117,3 +117,23 @@ Sampled Blocks 39, 41, 50, 51, 52, 53, 54, 55, 56
 May 17th
 
 Finished PLER sampling and moved on to GITR sampling in control/ irrigated blocks. Sampled Blocks 54, 56, 2, 3, 4, 5, 9. Escaped cows were seen on the hill around 08:30, potentially grazed on Blocks 17, 18, 20, 21. Removed by Andrea
+
+May 20th
+
+Sampled Blocks 5,8,9,10,12,13,14,17,18.
+
+May 21st
+
+Met with Lauren and made changes to sampling plan. Going forward, neighborhood stem counts won't be taken for phytometers when the background plot is homogeneous. Instead, one estimate of background density will be made at each neighborhood size at the center of subplot 5. For all homogeneous subplots, the central estimate will be used as the neighborhood background estimates. Additionally, some backgrounds have For non-homogeneous plots, the old sampling procedure will be followed with stem counts being done for each neighborhood used during phytometer collections.
+
+The total number of phytometer individuals in each neighborhood and in the whole subplot also now need to be counted. 
+
+Sampled Blocks 12,18,22
+
+May 22nd
+
+Techs wanted a clear rule for determining background homogeneity. Decided that is sublplots are 2/3 or more similar in distribution and density of background species then they can be considered the same. Sampled Blocks 18, 20,21,28,30,31,33.
+
+May 23rd
+
+DB's last day. Sampled Blocks 26, 31, 33, 34, 36, 37, 39, 41, 42. Carmen drove down to SFREC to sample over the weekend.
