@@ -136,4 +136,20 @@ Techs wanted a clear rule for determining background homogeneity. Decided that i
 
 May 23rd
 
-DB's last day. Sampled Blocks 26, 31, 33, 34, 36, 37, 39, 41, 42. Carmen drove down to SFREC to sample over the weekend.
+DB's last day. Sampled Blocks 26, 31, 33, 34, 36, 37, 39, 41, 42. Carmen (CW) drove down to SFREC to sample over the weekend.
+
+May 24th
+
+CW joined for sampling. Sampled Blocks
+
+May 25th
+
+Marina (ML) came down for the day to help out. JS, CW, and ML revised sampling protocol and created new datasheets for future species. After talking with Lauren decided to drop Trifolium hirtum and Bromus hordeaceus. New Sampling Procedure can be found on the google drive.
+
+May 26th
+
+JS and CW trialed new procedure with AVBA collections. Have decided to collect AVBA inflorescences as no allometric relationship exists from Mega Comp. Glumes will be counted to get total number of seeds.  
+
+May 27th
+
+JS, CW, and SB sampled Blocks... CW returned to Eugene and Sam Metzger (SM) drove down to help for a few weeks.
