@@ -152,4 +152,46 @@ JS and CW trialed new procedure with AVBA collections. Have decided to collect A
 
 May 27th
 
-JS, CW, and SB sampled Blocks... CW returned to Eugene and Sam Metzger (SM) drove down to help for a few weeks.
+JS and SB sampled GITR from Blocks 48,49,50,51,52,53,54 while CW started AVBA sampling. CW returned to Eugene and Sam Metzger (SM) drove down to help for a few weeks.
+
+May 28th
+
+JS trained SM on AVBA sampling while SB continued to collect GITR. SB collected GITR from blocks 52,55,56
+
+May 29th
+
+SB collected PLER from block 21 (was missed in previous sampling). JS, SM, and SB sampled AVBA
+
+May 30th
+
+SB, SM, and JS collected AVBA
+
+May 31st
+
+SB, SM, and JS collected AVBA
+
+June 3rd
+
+SM and SB finished AVBA sampling. Rachael Dennis flew down on June 2nd to help for the week and was started on TACA sampling. Sampled TACA from blocks 1,2,3,4,5,7,8,10
+
+June 4th
+
+JS, RD, SM, and SB sampled TACA from blocks 3,6,11,12,13,14,15,16,19,20,21,22,23,24,25,28. Was over 100 out so only sampled for ~7 hours
+
+June 5th
+
+JS, RD, SM, and SB sampled TACA from blocks 16,17,18,25,26,27,28,29,30,31,32,33,37,38,40,41,42,43,44
+
+June 6th
+
+JS, RD, SM, and SB sampled TACA from blocks 34,35,36,38,39,41,42,44,45,46,47,48,49,50,51,52
+
+June 7th
+
+JS, RD, SM, and SB sampled TACA from blocks 36,52,53,54,55,56, completing TACA sampling. Started LOMU sampling in blocks 1,2,3,4,5,7,8,10. Sampled not placed in drying oven on the 7th because inflorescence length might be measured and drying may make then more difficult to handle.
+
+June 10th
+
+RD left on June 8th, Lauren Hallett (LH) came down to help on June 9th.
+
+
