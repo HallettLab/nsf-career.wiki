@@ -192,6 +192,5 @@ JS, RD, SM, and SB sampled TACA from blocks 36,52,53,54,55,56, completing TACA s
 
 June 10th
 
-RD left on June 8th, Lauren Hallett (LH) came down to help on June 9th.
-
+RD left on June 8th, Lauren Hallett (LH) came down to help on June 9th. All sampled LOMU, blocks 3,5,6,8,9,11,12,14,15,16,17,18,19,28,29,30.
 
