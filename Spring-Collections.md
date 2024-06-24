@@ -200,7 +200,7 @@ Sampled LOMU blocks 14,15,18,19,20,21,22,23,24,25,31,32,33,39,38,40,43
 
 June 12th
 
-Sampled LOMU blocks 25,26,27,34,40,41,42,48,38,37,43,44,45,48,49
+Sampled LOMU blocks 25,26,27,34,40,41,42,48,38,37,43,44,45,48,49. LH drove back to Eugene and took sample boxes with her.
 
 June 13th
 
@@ -208,5 +208,37 @@ Sampled LOMU blocks 40,41,42,45,34,35,36,54,39,48,47,46,49,50,51,52,53,55
 
 June 14th
 
-Finished sampling LOMU in blocks 42,54,55,56. Started sampling ACAM in blocks 1,2,3,4,5,6,7,8,9
+Finished sampling LOMU in blocks 42,54,55,56. Started sampling ACAM in blocks 1,2,3,4,5,6,7,8,9. Last day of sampling for SM. For ACAM sampling switched back to doing percent cover for weeds, but did it at the neighborhood level rather than subplot as done for ERBO, TRWI, PLER, GITR.
+
+June 17th
+
+JS and SB sampled ACAM in blocks 10-21. Adrienne Rizzo (AR) drove to help sample the rest of the week.
+
+June 18th
+
+Sampled ACAM in blocks 22-33 with JS spending the day training AR.
+
+June 19th
+
+All sampled ACAM in blocks 29 and 34-50
+
+June 20th
+
+Finished ACAM sampling, blocks 45 and 49-56.
+
+June 21st
+
+All did weed estimates in blocks 1-56. Estimated the cover of dominant grass and forb weeds at the block level and refined to specific plots if needed. JS stared drying LOMU samples (blocks 1-10 for phytos and all backgrounds)
+
+June 22nd
+
+AR returned to Eugene, took sample boxes with her. JS put LOMU phytos blocks 11-16 in the drying oven.
+
+June 23rd
+
+JS put LOMU phytos blocks 17-47 in the drying oven.
+
+June 24th
+
+JS and SB, with Leslie and SFREC staff, cleaned out the lab, organized samples. JS put LOMU phytos blocks 48-56 in drying oven.
 
