@@ -242,3 +242,7 @@ June 24th
 
 JS and SB, with Leslie and SFREC staff, cleaned out the lab, organized samples. JS put LOMU phytos blocks 48-56 in drying oven.
 
+June 25th
+
+JS pulled 9 TMS sensors out of Blocks 22,23,24,37,38,39,40,41,42. Sensors will be brought back to Eugene to download soil moisture data
+
